@@ -16,7 +16,5 @@ npx https://github.com/leizha/hello
 
 ```bash
 npm install
-npm run dev
-npm run bundle
-./dist/hello
+npm start
 ```

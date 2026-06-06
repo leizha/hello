@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "A simple hello world CLI",
   "type": "module",
-  "main": "dist/index.js",
   "bin": {
     "hello": "dist/hello"
   },
@@ -12,11 +11,9 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc",
     "bundle": "esbuild src/index.ts --bundle --platform=node --format=cjs --banner:js='#!/usr/bin/env node' --outfile=dist/hello && chmod +x dist/hello",
     "prepare": "npm run bundle",
-    "start": "node dist/index.js",
-    "dev": "tsx src/index.ts"
+    "start": "node dist/hello"
   },
   "repository": {
     "type": "git",
@@ -30,10 +27,5 @@
   "license": "MIT",
   "dependencies": {
     "esbuild": "^0.28.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.15.0",
-    "tsx": "^4.19.0",
-    "typescript": "^6.0.0"
   }
 }
