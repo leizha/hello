@@ -4,16 +4,13 @@
   "description": "A simple hello world CLI",
   "type": "module",
   "bin": {
-    "hello": "dist/hello"
+    "hello": "src/index.js"
   },
   "files": [
-    "dist",
     "src"
   ],
   "scripts": {
-    "bundle": "esbuild src/index.ts --bundle --platform=node --format=cjs --banner:js='#!/usr/bin/env node' --outfile=dist/hello && chmod +x dist/hello",
-    "prepare": "npm run bundle",
-    "start": "node dist/hello"
+    "start": "node src/index.js"
   },
   "repository": {
     "type": "git",
@@ -24,8 +21,5 @@
     "hello"
   ],
   "author": "leizha",
-  "license": "MIT",
-  "dependencies": {
-    "esbuild": "^0.28.0"
-  }
+  "license": "MIT"
 }
